@@ -33,7 +33,6 @@ export default function Planet({ feature, index, song, tempo, minor, paused, hov
   const atmosphere = 0.4 + (song?.valence ?? 0.3) * 1.4;
 
   // The shader materials, made once per planet. "uniforms" are the values
-  // we pass from JavaScript into the shader; we update them in useFrame.
   const surface = useMemo(() => new THREE.ShaderMaterial({
     vertexShader: PLANET_VERTEX,
     fragmentShader: PLANET_FRAGMENT,

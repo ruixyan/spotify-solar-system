@@ -2,7 +2,6 @@
 import { PLANET_FEATURES, RING_THRESHOLD, SUN_DESCRIPTION, formatValue, orbitPeriod, orbitRadius } from "../modules/features";
 
 export default function FocusPanel({ song, focused, hovered, onSelect }) {
-  // Prefer the followed planet; otherwise show whatever is hovered
   const target = focused ?? hovered;
   const tempo = song?.tempo || 60;
 
