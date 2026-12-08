@@ -1,0 +1,35 @@
+{
+  "about": "Made-up audio features for testing. Not real songs.",
+  "samples": [
+    {
+      "id": "neon-drive",
+      "title": "Neon Drive",
+      "note": "Fast, electronic, high energy",
+      "features": { "key": 1, "mode": 0, "tempo": 124, "time_signature": 4, "energy": 0.82, "valence": 0.64, "danceability": 0.76, "acousticness": 0.03, "instrumentalness": 0.1, "speechiness": 0.06, "liveness": 0.12, "loudness": -4.8 }
+    },
+    {
+      "id": "porch-light",
+      "title": "Porch Light",
+      "note": "Slow, acoustic, calm",
+      "features": { "key": 7, "mode": 1, "tempo": 92, "time_signature": 4, "energy": 0.28, "valence": 0.58, "danceability": 0.51, "acousticness": 0.88, "instrumentalness": 0.02, "speechiness": 0.04, "liveness": 0.21, "loudness": -11.5 }
+    },
+    {
+      "id": "night-bus",
+      "title": "Night Bus",
+      "note": "Instrumental, moody, minor key",
+      "features": { "key": 9, "mode": 0, "tempo": 78, "time_signature": 4, "energy": 0.35, "valence": 0.33, "danceability": 0.66, "acousticness": 0.45, "instrumentalness": 0.91, "speechiness": 0.05, "liveness": 0.09, "loudness": -13.2 }
+    },
+    {
+      "id": "cipher",
+      "title": "Cipher",
+      "note": "Rap, lots of spoken words",
+      "features": { "key": 6, "mode": 1, "tempo": 146, "time_signature": 4, "energy": 0.68, "valence": 0.47, "danceability": 0.8, "acousticness": 0.12, "instrumentalness": 0, "speechiness": 0.41, "liveness": 0.18, "loudness": -6.1 }
+    },
+    {
+      "id": "stadium-waltz",
+      "title": "Stadium Waltz",
+      "note": "Recorded live, 3 beats per bar",
+      "features": { "key": 2, "mode": 1, "tempo": 168, "time_signature": 3, "energy": 0.74, "valence": 0.71, "danceability": 0.39, "acousticness": 0.22, "instrumentalness": 0.04, "speechiness": 0.08, "liveness": 0.86, "loudness": -7 }
+    }
+  ]
+}
